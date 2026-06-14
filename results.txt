@@ -1,0 +1,12 @@
+文件：test1.jpg
+英文：a black car parked on the side of a road
+中文：一辆停在路边的黑色汽车
+----------------------------------------
+文件：test3.jpg
+英文：a girl standing on the rocks near the ocean
+中文：一个女孩站在海边岩石上
+----------------------------------------
+文件：test2.jpg
+英文：a cat in a box
+中文：盒子里的猫
+----------------------------------------
